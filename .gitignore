@@ -1,0 +1,26 @@
+# NEBULA Test Results and Generated Files
+nebula_results.json
+NebulaResults_*.csv
+NebulaResults_*.json
+NebulaResults_*.html
+
+# PowerShell session history
+ConsoleHost_history.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
